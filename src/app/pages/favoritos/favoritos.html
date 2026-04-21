@@ -1,0 +1,15 @@
+<h2>Destinos desejados</h2>
+
+<div *ngIf="favService.listar().length === 0">
+  <p>Nenhum destino selecionado</p>
+</div>
+
+<div class="lista">
+  <app-card-destino
+    *ngFor="let destino of favService.listar()"
+    [destino]="destino"
+    (remover)="remover(destino)">
+  </app-card-destino>
+</div>
+
+<p>Total de itens: {{ favService.listar().length }}</p>

@@ -1,0 +1,8 @@
+<div class="lista">
+  <app-card-destino
+    *ngFor="let d of destinos"
+    [destino]="d"
+    (favoritar)="adicionar($event)"
+    (remover)="remover($event)">
+  </app-card-destino>
+</div>

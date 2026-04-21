@@ -1,0 +1,55 @@
+.card {
+  width: 100%;  /* 🔥 IMPORTANTE para grid */
+  max-width: 320px; /* 🔥 controla tamanho */
+  background: rgb(236, 240, 242);
+  border-radius: 15px;
+  padding: 15px;
+  margin: 0; /* 🔥 tira margem que quebra layout */
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+.card img {
+  width: 100%;
+  height: 220px;
+  object-fit: contain; /* 🔥 MOSTRA A IMAGEM INTEIRA */
+  background: #ddd; /* 🔥 fundo para não ficar estranho */
+  border-radius: 8px;
+}
+:host {
+  display: block;   /* 🔥 ESSENCIAL */
+}
+.acoes {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.btn-add {
+  background: #e91e63;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.btn-remove {
+  background: #9e9e9e;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.btn-add:hover {
+  background: #c2185b;
+}
+
+.btn-remove:hover {
+  background: #757575;
+}

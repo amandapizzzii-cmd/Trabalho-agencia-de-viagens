@@ -1,0 +1,18 @@
+<div class="card">
+
+  <img 
+    [src]="destino.imagem"
+    [alt]="destino.destino"
+    (error)="imagemErro($event)">
+
+  <h3>{{ destino.destino }}</h3>
+  <p>Duração: {{ destino.duracao }}</p>
+  <p>Preço: {{ destino.preco }}</p>
+  <p>Tipo: {{ destino.tipo }}</p>
+
+  <div class="acoes">
+    <button class="btn-add" (click)="add()">❤️ Favoritar</button>
+    <button class="btn-remove" (click)="remove()">Remover</button>
+  </div>
+
+</div>
